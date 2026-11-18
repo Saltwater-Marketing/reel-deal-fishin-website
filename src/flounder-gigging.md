@@ -1,16 +1,10 @@
 ---
 layout: trip.njk
-# DRAFT: flounder gigging is off the live site. Not built or listed.
-# To bring it back: set permalink to /flounder-gigging.html, delete the
-# eleventyExcludeFromCollections line, re-add it to site.json nav and
-# (the old /flounder-gigging address currently redirects to the home page)
-# trips.json, and remove the /flounder-gigging redirect in netlify.toml.
-permalink: false
-eleventyExcludeFromCollections: true
+permalink: /flounder-gigging.html
 title: "Flounder Gigging Charters in New Smyrna Beach | Reel Deal"
 description: "Night flounder gigging in the Indian River Lagoon near New Smyrna Beach. Lights, gigs & license included. Calm water, great for families. Book a night out."
-hero: gig-a
-heroAlt: "Guests with a deck full of flounder after a night gigging trip"
+hero: gig-flounder-night
+heroAlt: "Two guests at the dock at night with a deck full of gigged flounder on the Reel Deal boat"
 eyebrow: "Our signature night trip"
 h1: "Flounder Gigging Charters in New Smyrna Beach, FL"
 subhead: "Florida's Best Kept Night Fishing Secret"
@@ -21,7 +15,8 @@ facts:
   - { label: "When", value: "After dark" }
   - { label: "Where", value: "Shallow backwaters of the Indian River Lagoon" }
   - { label: "Range", value: "Southern Jacksonville to New Smyrna Beach" }
-  - { label: "Group", value: "Private, your group only" }
+  - { label: "Group", value: "Private, 1 to 6 guests" }
+  - { label: "Price", value: "From $700, all year" }
 speciesTitle: "What You Might Gig or Spot"
 species:
   - { name: "Southern Flounder", note: "Flat and fantastic on the grill.", img: "sp-flounder" }
@@ -86,4 +81,4 @@ When you see one, you strike. No casting and no bait, just a multi prong gig and
 
 We run gigging trips along Florida's east coast from southern Jacksonville to St. Augustine, Palm Coast and New Smyrna Beach, depending on the time of year and conditions. Clear water and calm wind make the best nights, and September 2026 produced solid catches headed for the dinner table ([September report](/fishing-reports/new-smyrna-beach-fishing-report-september-2026)).
 
-Prefer to fish for flounder by day? They're part of our [inshore trips](/inshore). Want another night on the water? Try a [bioluminescence tour](/bio-tour) on a warm summer night.
+Prefer to fish for flounder by day? They're part of our [inshore trips](/inshore). Want another night on the water? Try a [bioluminescence tour](/dolphin#bioluminescence) on a warm summer night.
