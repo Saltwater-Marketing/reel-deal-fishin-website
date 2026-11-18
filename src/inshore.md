@@ -66,7 +66,7 @@ Their bite is a light tap, then weight. Watch your line, not just the rod tip. I
 
 <h2 id="flounder">Trout, Black Drum and Flounder</h2>
 
-**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed ([January report](/fishing-reports/new-smyrna-beach-fishing-report-january-2026)). **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer.
+**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed ([January report](/fishing-reports/new-smyrna-beach-fishing-report-january-2026)). **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer. If you'd rather hunt flounder by light, try our [night flounder gigging trips](/flounder-gigging).
 
 ## When to Book Inshore
 
