@@ -54,7 +54,7 @@ See [our redfish charters](/redfish) for where they are through the year and how
 
 These are the fish that make people come back. They hold tight to bridges, docks, mangrove roots and deeper edges, and when they eat, it's fast.
 
-From late April into summer, the bite builds around the bridges. Early mornings with moving water and the last light before dark are the windows, and live bait has been the most consistent. Late spring is when the bridges give up trophy class fish, and the night bite under the dock lights can be some of the most consistent fishing of the year ([May report](/fishing-reports/new-smyrna-beach-fishing-report-may-2026)). The night bite carries into fall too: on one November trip they were on fire after dark, and a young angler outfished the grown-ups. Snook can only be kept in open season and within the slot, and Capt. Chad handles the rules.
+From late April into summer, the bite builds around the bridges. Early mornings with moving water and the last light before dark are the windows, and live bait has been the most consistent. Late spring is when the bridges give up trophy class fish, and the night bite under the dock lights can be some of the most consistent fishing of the year ([May report](/fishing-reports/new-smyrna-beach-fishing-report-may-2026)). The night bite carries into fall too: on one November trip they were on fire after dark, and a young angler outfished the grown-ups. November 2026 put quality snook in the boat on both day and night trips ([November report](/fishing-reports/new-smyrna-beach-fishing-report-november-2026)). Snook can only be kept in open season and within the slot, and Capt. Chad handles the rules.
 
 <h2 id="sheepshead">Sheepshead</h2>
 
@@ -66,7 +66,7 @@ Their bite is a light tap, then weight. Watch your line, not just the rod tip. I
 
 <h2 id="flounder">Trout, Black Drum and Flounder</h2>
 
-**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed ([January report](/fishing-reports/new-smyrna-beach-fishing-report-january-2026)). **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer.
+**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed. **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer.
 
 ## When to Book Inshore
 

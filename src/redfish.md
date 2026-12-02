@@ -44,7 +44,7 @@ They feed on the flats, in the creeks, along docks and on the Ponce Inlet rocks.
 - **Spring:** steady reds around New Smyrna Beach and the inlet. One April trip, a 5 year old put one in the boat that was just about his size, and quality reds showed up trip after trip through May, best early before the afternoon storms.
 - **Summer:** slot fish and oversized bulls around moving water and tide changes. On hot nights, big reds feed around docks, bridges and deeper structure after dark.
 - **Late summer:** oversized redfish make long, hard runs along the inlet rocks.
-- **Fall:** reds take over the backwaters and creeks, from slot fish to oversized, and multiple hookups in a trip are common ([September report](/fishing-reports/new-smyrna-beach-fishing-report-september-2026)). October is big fish month ([October report](/fishing-reports/new-smyrna-beach-fishing-report-october-2026)).
+- **Fall:** reds take over the backwaters and creeks, from slot fish to oversized, and multiple hookups in a trip are common. October is big fish month ([October report](/fishing-reports/new-smyrna-beach-fishing-report-october-2026)), and the bulls kept coming through November's cold fronts, on night trips too ([November report](/fishing-reports/new-smyrna-beach-fishing-report-november-2026)).
 
 ## How We Fish for Them
 
