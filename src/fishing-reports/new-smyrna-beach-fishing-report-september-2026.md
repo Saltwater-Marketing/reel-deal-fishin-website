@@ -52,7 +52,7 @@ Snook mixed in with the redfish action, including some bigger fish. A quiet morn
 
 ### **Flounder**
 
-After dark, our nighttime gigging trips ran through September. The flounder cooperated, with solid catches and plenty of fish headed home for the dinner table.
+After dark, our nighttime gigging trips ran through September. The flounder cooperated, with solid catches and plenty of fish headed home for the dinner table. More on [flounder gigging](/flounder-gigging).
 
 ### **Heading Into October**
 

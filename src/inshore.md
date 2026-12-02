@@ -3,8 +3,8 @@ layout: trip.njk
 permalink: /inshore.html
 title: "New Smyrna Beach Inshore Fishing Charters | Reel Deal"
 description: "Light tackle inshore fishing near New Smyrna & Daytona Beach for redfish, snook, sheepshead & trout. Private trips, gear & license included. Book now."
-hero: r-sep-2
-heroAlt: "Guest holding a redfish on a sunny inshore trip near New Smyrna Beach"
+hero: inshore-snook
+heroAlt: "Capt. Chad Knight and a young angler holding a snook on the Indian River Lagoon near New Smyrna Beach"
 eyebrow: "Private inshore charter"
 h1: "New Smyrna Beach Inshore Fishing Charters"
 subhead: "Redfish, snook, sheepshead and trout on light tackle"
@@ -66,7 +66,7 @@ Their bite is a light tap, then weight. Watch your line, not just the rod tip. I
 
 <h2 id="flounder">Trout, Black Drum and Flounder</h2>
 
-**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed. **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer.
+**Speckled trout** feed on the grass flats and edges, strongest in spring and fall. **Black drum** cruise shallow flats, oyster bars and dock lines in winter, rooting and tailing as they feed. **Flounder** hold on sandy cuts, mangrove points and oyster edges, with fall the strongest season. Bigger ones show up just off the beach in summer: doormat flounder come over the rail on [nearshore trips](/nearshore) in midsummer. If you'd rather hunt flounder by light, try our [night flounder gigging trips](/flounder-gigging).
 
 ## When to Book Inshore
 

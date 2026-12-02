@@ -23,6 +23,10 @@
         "a": "If you need to cancel or reschedule, give Capt. Chad as much notice as possible so he can rebook the slot. Weather cancellations are fully refunded or rescheduled."
       },
       {
+        "q": "Do you offer flounder gigging?",
+        "a": "Yes. <a href=\"/flounder-gigging\">Nighttime flounder gigging</a> runs all year, starting at $700 for a private trip of up to 6 guests. Capt. Chad hunts flounder in shallow, calm water after dark using custom lighting and hand held gigs, and all gear is included."
+      },
+      {
         "q": "Do you offer gift cards?",
         "a": "Yes. Gift cards are available on our booking page, or call Capt. Chad at (386) 853-4814."
       }
@@ -103,7 +107,7 @@
       },
       {
         "q": "Do you keep fish?",
-        "a": "Yes, for in season species like redfish, trout, flounder and sheepshead, following Florida's size and bag limits. Sharks are always catch and release."
+        "a": "Yes, for in season species like redfish, trout, flounder and sheepshead, following Florida's size and bag limits. Legal sharks can be kept too, within the same rules."
       },
       {
         "q": "What do you catch nearshore?",

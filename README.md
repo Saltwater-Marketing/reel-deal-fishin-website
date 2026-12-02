@@ -36,3 +36,14 @@ Then link the new report from the trip page it covers (the inshore, redfish, nea
 ## Test deploys stay out of Google
 
 Every page gets `noindex` unless Netlify builds in production with the primary domain set to www.reeldealfishin.com (see `src/_data/build.js`). The *.netlify.app preview can be shared and tested safely. After the domain is connected, trigger one more deploy so the live site builds as indexable, then check the home page source for no `noindex`.
+
+## Domain and DNS (launched November 2026)
+
+- reeldealfishin.com is registered at GoDaddy, and its DNS is managed at GoDaddy (moved off Wix's nameservers at launch).
+- `@` A record → `75.2.60.5` (Netlify); `www` CNAME → `reel-deal-fishin-website.netlify.app`. www is the primary domain.
+- Email is Microsoft 365 bought through GoDaddy: keep the MX (`reeldealfishin-com.mail.protection.outlook.com`), SPF, `NETORGFT…onmicrosoft.com` TXT and `_dmarc` records when touching DNS.
+- The three `google-site-verification` TXT records keep Search Console verified.
+
+## Google rating and review count
+
+The "5.0 · N Google reviews" line comes from `rating` and `count` in `src/_data/reviews.json`. A GitHub Action (`.github/workflows/update-google-reviews.yml`) refreshes them on the 1st of every month from the Google Places API and commits the change, which republishes the site. It needs the repo secret `GOOGLE_PLACES_API_KEY`. To run it now: GitHub → Actions → "Update Google review count" → Run workflow. If Google's numbers look wrong (e.g. a big drop), it leaves the site unchanged and the run shows as failed.

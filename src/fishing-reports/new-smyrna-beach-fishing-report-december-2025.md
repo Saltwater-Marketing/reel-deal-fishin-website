@@ -41,7 +41,7 @@ Our flounder this month came on night gigging trips. Early in December the water
 
 That crew stuck a fish on the first drift and kept going, one after another, and finished the night with a cooler of thick, healthy flatfish.
 
-In mid December the boys from Boat Outfitters went out on a night with calm wind, clear water and excellent visibility. Sharp eyes and good teamwork filled the deck with limits of quality flounder.
+In mid December the boys from Boat Outfitters went out on a night with calm wind, clear water and excellent visibility. Sharp eyes and good teamwork filled the deck with limits of quality flounder. See how a night works on our [flounder gigging trips](/flounder-gigging).
 
 ### **What Lined Up This Month**
 

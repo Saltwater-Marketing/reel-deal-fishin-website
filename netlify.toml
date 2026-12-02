@@ -249,13 +249,6 @@
   status = 301
   force = true
 
-# Flounder gigging is no longer offered (page kept as a draft in src/flounder-gigging.md)
-[[redirects]]
-  from = "/flounder-gigging"
-  to = "/"
-  status = 301
-  force = true
-
 [[redirects]]
   from = "/new-smyrna-beach-fishing-reports"
   to = "/fishing-reports"
